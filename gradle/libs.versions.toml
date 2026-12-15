@@ -7,7 +7,7 @@
 kotlin = "2.5.0"
 ktlint = "14.2.0"
 kotlinxSerialization = "1.13.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 # Gdx
 gdx = "1.14.2"
